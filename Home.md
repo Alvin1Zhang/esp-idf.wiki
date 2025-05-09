@@ -46,6 +46,7 @@ This internal project has the workflow as shown below, basically containing stat
 
 <img width="306" alt="IDFGH workflow" src="https://github.com/user-attachments/assets/0026be8e-1851-4a06-a086-0a43f9584732" />
 
+
 Here are the terms and definitions of the workflow. 
 
 * **Opened** 
