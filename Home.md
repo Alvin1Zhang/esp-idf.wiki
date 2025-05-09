@@ -1,12 +1,8 @@
 Welcome to the ESP-IDF project on GitHub. This page provides non-technical information w.r.t. ESP-IDF issue tracker work scope, workflow processes and etc.  
 
--------
-
 ## 1. Roadmap
 
 The roadmap of ESP-IDF is available [here](https://github.com/espressif/esp-idf/blob/master/ROADMAP.md), and will update at least once in a year, to share the planning for the coming year. By openly sharing this information, we aim to enhance our customers' understanding, promote transparency and ensure alignment with the overarching objectives of the ESP-IDF project.  
-
--------
 
 ## 2. ESP-IDF Work Scope
 
@@ -39,8 +35,6 @@ For issues that fall outside the scope of the ESP-IDF project, the following str
 	* For services like get samples, privacy-sensitive issues, information of new silicon etc., please [Contact Sales](https://www.espressif.com/en/contact-us/sales-questions) 
 * **Transfer**: if the issue is not related to ESP-IDF but still relevant to other Espressif Systems repositories, we will transfer the ticket to the appropriate repository for further support. 
 * **Redirect**: If the issue is related to a third-party library or service, the contributor may be directed to the appropriate repository or community for further support, and the issue in ESP-IDF issue tracker will be closed. 
-
--------
 
 ## 3. ESP-IDF Issue Tracker Support Workflow
 
@@ -76,12 +70,9 @@ The status change of a ticket in the project is synchronized to the correspondin
 * "Status: Reviewing" on GitHub = Reviewing status in Jira 
 * "Status: Done" on GitHub = Done status in Jira 
 
--------
-
 ## 4. Suggestions for ESP-IDF
 
 Your feedback matters! We value feedback that helps improve ESP-IDF, including general suggestions as well as issues, features, or pull requests. Feel free to report in the [ESP-IDF Issue Tracker](https://github.com/espressif/esp-idf/issues) or write to sales@espressif.com. 
 
 We hope this wiki helps you navigate the ESP-IDF GitHub repository and contributes to a smooth and productive experience for everyone involved. Thank you for contributing to the ESP-IDF project! 
 
--------
